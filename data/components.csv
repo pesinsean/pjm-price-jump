@@ -1,0 +1,29 @@
+element,group,2020,2021,2022,2023,2024,2025,2025 Jan-Sep,2026 Jan-Sep
+Gas,fuel,9.03,21.43,41.42,13.60,13.41,22.21,21.97,24.00
+Coal,fuel,5.17,4.11,5.66,4.49,4.09,3.89,3.62,4.59
+Oil,fuel,0.07,0.25,1.42,0.31,1.08,2.46,2.66,4.98
+Landfill gas,fuel,0.00,0.00,0.02,0.06,0.05,0.10,0.08,0.15
+Variable operations,fuel,0.84,0.84,0.94,1.10,1.43,1.34,1.30,1.64
+Transmission constraint penalty factor,lines,1.67,3.31,4.63,1.62,3.01,5.65,5.31,14.11
+CO2 cost,emissions,0.37,1.08,1.74,1.93,1.94,2.23,2.08,3.86
+NOx cost,emissions,0.01,0.19,2.17,0.51,0.09,0.09,0.07,0.20
+SO2 cost,emissions,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+Opportunity cost adder,emissions,0.07,0.16,1.58,0.87,1.24,1.28,1.17,2.90
+Renewable energy credits,emissions,-0.01,-0.03,-0.39,-0.07,-0.07,-0.15,-0.14,-0.45
+Positive markup,markups,0.88,3.68,7.29,3.29,3.56,3.56,3.64,6.33
+Negative markup,markups,-0.72,-1.99,-3.96,-2.56,-3.58,-3.72,-3.74,-5.68
+Ten percent adder,markups,1.68,2.54,4.70,1.95,2.00,3.12,3.06,3.71
+Variable maintenance,markups,1.34,1.36,2.40,2.31,3.18,3.40,3.46,3.77
+Scarcity or operating reserve demand curves,shortage,0.08,0.22,5.05,0.07,0.17,1.00,1.32,3.48
+Emergency demand response,shortage,0.00,0.00,1.75,0.00,0.00,0.67,0.89,0.06
+Price responsive demand,shortage,0.00,0.00,0.00,0.00,0.00,0.00,0.00,0.66
+PJM administrative cap,shortage,0.00,0.00,-1.39,0.00,0.00,-0.08,-0.11,-0.34
+Market-to-market,other,0.00,0.41,2.48,0.41,0.34,0.62,0.59,2.66
+Ancillary service redispatch cost,other,0.13,0.35,1.45,0.50,1.33,1.27,1.21,2.00
+Increase generation differential,other,0.06,0.13,0.35,0.13,0.24,0.46,0.50,1.22
+Decrease generation differential,other,-0.02,-0.03,-0.04,-0.01,-0.04,-0.20,-0.25,-0.13
+LPA rounding difference,other,0.18,0.18,0.64,0.40,0.18,0.32,0.38,0.54
+LPA-SCED differential,other,0.01,0.07,-0.03,0.00,0.00,0.00,0.00,0.00
+Unexplained,other,0.91,1.51,0.25,0.15,0.09,1.20,1.41,0.69
+Other,other,0.00,0.01,0.02,0.02,0.02,0.03,0.02,0.02
+Total printed in the report,total,21.77,39.78,80.14,31.08,33.74,50.73,50.51,74.98
