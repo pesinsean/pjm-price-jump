@@ -31,6 +31,8 @@ node tests/prices.test.js
 
 The tests need Node.js (CI uses version 22) and no packages.
 
+CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then `npm run lint`.
+
 ## Notes and limits
 
 - Nothing here is modeled. These are published figures, grouped into six causes. Our groups match the monitor's own totals to within a cent.
