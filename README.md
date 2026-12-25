@@ -12,6 +12,10 @@ PJM runs the largest power market in the U.S. Its average price rose 48% in the 
 
 [![The PJM price page: a step chart from $50.51 per MWh in 2025, with power line limits adding $8.80 and fuel adding $5.73](docs/screenshot.png)](https://pesinsean.github.io/pjm-price-jump/)
 
+## Background
+
+The topic comes from a Duke course on electricity markets (ENV 717) that I took in spring 2026. This is a solo project with a new question and newer data, done after the class and published in December 2026. There's no original paper to link, and no course assignment is included.
+
 ## What's here
 
 | File | What it does |
@@ -22,6 +26,20 @@ PJM runs the largest power market in the U.S. Its average price rose 48% in the 
 | `prices.js` | Groups the parts and works out what changed |
 | `index.html` | The interactive page. Open it in a browser |
 | `tests/prices.test.js` | Checks the data against the printed totals, and every result quoted on the page |
+
+## Method
+
+1. Copy the market monitor's breakdown of the average price into 27 parts, for each period.
+2. Group the parts into six causes, such as fuel, power line limits and emissions costs.
+3. Subtract one period from the other. Each cause's share is its change divided by the sum of the changes.
+
+## Check against published numbers
+
+- All periods add up to the total printed in the monitor's reports, within 2 cents per MWh.
+- For 2026, the monitor printed $8.81 for line limits, $5.73 for fuel, $3.32 for emissions and $1.71 for market power. My groups match each one within a cent.
+- For 2025, they match its $9.94 for fuel, $2.64 for line limits and $1.20 for market power within a cent.
+
+This shows the data was copied and grouped correctly. It doesn't test the monitor's method, which PJM disputes.
 
 ## Run the tests
 
@@ -35,7 +53,7 @@ CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then
 
 ## Notes and limits
 
-- Nothing here is modeled. These are published figures, grouped into six causes. Our groups match the monitor's own totals to within a cent.
+- Nothing here is modeled. These are published figures, grouped into six causes. The totals are checked above.
 - Every period adds up to its printed total within 2 cents. The page puts that rounding in "Everything else".
 - Wholesale energy only. Bills also include capacity, delivery and taxes.
 - Removing the penalties wouldn't lower the price by exactly their amount.
@@ -49,7 +67,7 @@ CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then
 - Monitoring Analytics, Market Monitor Report to the PJM Members Committee, August 2026
 - Reuters, August 21, 2026, for PJM's reply
 
-The topic comes from a Duke course on electricity markets (ENV 717) that Sean Pesin took in spring 2026. Sean and Claude built this together afterward, with a new question and newer public data. No course assignment is included.
+Built with Claude.
 
 ## License
 
